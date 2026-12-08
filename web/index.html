@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumière</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="nav">
+    <img class="brand" src="logo.png" alt="Lumière">
+    <div class="tabs">
+      <div class="tab f" data-tab="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>Search</span></div>
+      <div class="tab f" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7v9h-5.5v-6h-6v6H3.5z"/></svg><span>Home</span></div>
+      <div class="tab f" data-tab="series"><svg viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="12" rx="2"/><path d="M8.5 3l3.5 3.5L15.5 3M8 21.5h8"/></svg><span>Shows</span></div>
+      <div class="tab f" data-tab="movies"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18M16 3v18M4 8h4M4 12h4M4 16h4M16 8h4M16 12h4M16 16h4"/></svg><span>Movies</span></div>
+      <div class="tab f" data-tab="anime"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/></svg><span>Anime</span></div>
+      <div class="tab f" data-tab="mylist"><svg viewBox="0 0 24 24"><path d="M12 4.5v15M4.5 12h15"/></svg><span>My List</span></div>
+      <div class="tab f" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span>Settings</span></div>
+    </div>
+    <div id="who"></div>
+  </header>
+  <main id="main"></main>
+</div>
+
+<section id="category" class="layer hidden"></section>
+<section id="detail" class="layer hidden"></section>
+<section id="streams" class="layer hidden"></section>
+<section id="entry" class="layer hidden"></section>
+<section id="login" class="layer hidden"></section>
+
+<section id="player" class="layer hidden">
+  <video id="video" playsinline></video>
+  <div id="pl-load" class="hidden">
+    <img id="pl-load-bg" alt=""><div class="shade"></div>
+    <div class="lbox">
+      <div id="pl-load-title"></div><div id="pl-load-sub"></div>
+      <div class="spin"></div>
+      <div id="pl-load-text"></div>
+      <div class="lbar"><i id="pl-load-bar"></i></div>
+      <div id="pl-load-stats"></div>
+    </div>
+  </div>
+  <div id="pl-cue" class="hidden"></div>
+  <div id="pl-msg" class="hidden"></div>
+  <div id="pl-top"><div id="pl-title"></div><div id="pl-sub"></div></div>
+  <div id="pl-pausebox" class="hidden"><small>You're watching</small><div id="pl-ptitle"></div><div id="pl-psub"></div><p id="pl-pdesc"></p></div>
+  <div id="pl-prompt" class="hidden"></div>
+  <div id="pl-panel" class="hidden"></div>
+  <div id="pl-ui">
+    <div id="pl-barrow"><div id="pl-bar"><div id="pl-buf"></div><div id="pl-pos"><i></i></div></div><span id="pl-left">0:00</span></div>
+    <div id="pl-row"><span id="pl-state">▶</span><span id="pl-time">0:00 / 0:00</span>
+      <span id="pl-hint">OK pause · ◀ ▶ 10 s · ▼ options · Back exit</span></div>
+    <div id="pl-btns"></div>
+  </div>
+</section>
+
+<div id="toast" class="hidden"></div>
+<div id="intro"><div class="beam"></div><img src="logo.png" alt="Lumière"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

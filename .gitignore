@@ -1,0 +1,20 @@
+# Build output (rebuild with tools/wsl/02-build.sh)
+dist/
+*.vpkg
+node_modules/
+
+# Test videos (large; generate your own with ffmpeg)
+testmedia/
+
+# Logs from the stick and the PC
+*.log
+
+# Reference checkouts and local editor/agent settings
+reference/
+.claude/
+.vscode/
+
+# Secrets, just in case
+.env
+*.pem
+*.key
